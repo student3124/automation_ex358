@@ -1,0 +1,135 @@
+  563  cd /automation_services/automation_ex358/
+  564  ls
+  565  git status 
+  566  ls
+  567  ansible -m ping al
+  568  ansible -m ping all
+  569  git config --global user.name
+  570  systemctl -t help
+  571  systemctl status sshd
+  572  systemctl 
+  573  systemctl --type=service
+  574  systemctl --type=socket
+  575  systemctl status NetworkManager-wait-online -l
+  576  systemctl list-unit-files 
+  577  systemctl is-active sshd
+  578  systemctl is-enabled sshd
+  579  systemctl list-units --type=service
+  580  systemctl list-units --type=service --all
+  581  systemctl list-unit-files --type=service
+  582  systemctl list-unit-files --type=service |grep crond
+  583  ps -up 
+  584  systemctl status sshd
+  585  ps -up 1153
+  586  systemctl stop sshd
+  587  systemctl status sshd
+  588  systemctl start sshd
+  589  systemctl status sshd
+  590  systemctl restart sshd
+  591  systemctl status sshd
+  592  systemctl reload sshd
+  593  systemctl status sshd
+  594  systemctl status iptables
+  595  cd /etc/NetworkManager/system-connections/
+  596  ll
+  597  cat ens160.nmconnection 
+  598  vim /etc/netconfig ens160.nmconnection 
+  599  vim /etc/netconfig 
+  600  vim /etc/NetworkManager/NetworkManager.conf 
+  601  vim /etc/NetworkManager/system-connections/ens160.nmconnection 
+  602  ip a
+  603  systemctl restart NetworkManager
+  604  ip a
+  605  vim /etc/NetworkManager/system-connections/ens160.nmconnection 
+  606  systemctl restart NetworkManager
+  607  ip a
+  608  nmcli device status 
+  609  nmcli con show
+  610  nmcli con show --active
+  611  ip addr
+  612  ip addr show ens160 
+  613  cd
+  614  nmcli con add con-name eth1 type ethernet ifname eth1
+  615  ip addr show
+  616  nmcli connection show
+  617  nmcli device status 
+  618  nmcli connection up eth1 
+  619  nmcli con add con-name eth1 type ethernet ifname eth1 ipv4.address 192.168.1.100/24 
+  620  nmcli connection show 
+  621  nmcli connection delete eth1 
+  622  nmcli con add con-name eth1 type ethernet ifname eth1 ipv4.address 192.168.1.100/24 
+  623  nmcli connection show
+  624  nmcli connection up eth1 
+  625  ip link show
+  626  nmcli device status 
+  627  nmcli connection delete eth1 
+  628  nmcli connection add con-name ens224 type ethernet ifname ens160 ipv4.addresses 192.168.1.100/24
+  629  ip a
+  630  nmcli connection show
+  631  nmcli device status 
+  632  nmcli connection up ens224 
+  633  nmcli connection show 
+  634  nmcli device status 
+  635  ip a
+  636  cat /etc/NetworkManager/system-connections/ens224.nmconnection 
+  637  nmcli connection show
+  638  nmcli device status 
+  639  nmcli connection del ens224 
+  640  nmcli show
+  641  nmcli con show
+  642  ip a
+  643  nmcli con add con-name ens224 type ethernet ifname ens224
+  644  nmcli connection show 
+  645  ip a
+  646  nmcli con show ens224
+  647  nmcli connection show static-ens225
+  648  nmcli connection show static-ens224
+  649  nmcli con show static-ens224
+  650  nmcli con show
+  651  nmcli con show ens224
+  652  nmcli con show ens160 
+  653  nmcli con mod ens224 ipv4.gateway 192.168.1.254
+  654  nmcli con modify ens224 ipv4.address 192.168.1.50/24 ipv4.gateway 192.168.1.254
+  655  ip a
+  656  nmcli connection down ens224 
+  657  nmcli connection up ens224 
+  658  ip a
+  659  route -n
+  660  cat /etc/resolv.conf 
+  661  nmcli general permissions 
+  662  nmcli general permissions ens224
+  663  nmcli connection show ens224 |grep ipv4
+  664  ip route 
+  665  cd /automation_services/automation_ex358/
+  666  ll
+  667  vim network_service.yml
+  668  ansible-navigator run network_service.yml -m stdout --syntax-check
+  669  ll
+  670  rm -rvf *.json
+  671  ll
+  672  vim ansible-navigator.yml
+  673  ansible-navigator run network_service.yml -m stdout --syntax-check
+  674  cat ansible-navigator.
+  675  cat ansible-navigator.yml 
+  676  vim ansible-navigator.yml 
+  677  ansible-navigator run network_service.yml -m stdout --syntax-check
+  678  ll
+  679  ansible-navigator run network_service.yml -m stdout
+  680  ip a
+  681  vim network_service.yml 
+  682  ansible-navigator run network_service.yml -m stdout
+  683  vim facts.yml
+  684  ansible-navigator run facts.yml -m stdout
+  685  vim facts.yml 
+  686  ansible-navigator run facts.yml -m stdout
+  687  vim facts.yml 
+  688  ansible-navigator run facts.yml -m stdout
+  689  vim facts.yml 
+  690  ansible-navigator run facts.yml -m stdout
+  691  vim facts.yml 
+  692  ansible-navigator run facts.yml -m stdout
+  693  git status 
+  694  git add .
+  695  git commit -m "added some playbook files"
+  696  git push origin main
+  697  git status 
