@@ -1,0 +1,11 @@
+---
+- name: collects information about the services on the system
+  hosts: node1
+  become: true
+  tasks:
+      - name: collect service status facts
+        ansible.builtin.service_facts:
+       
+      - name: display NetworkManager service state
+        ansible.builtin.debug:
+            var: ansible_facts['services']['NetworkManager.service']['state']
