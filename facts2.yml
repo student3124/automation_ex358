@@ -1,0 +1,11 @@
+---
+- name: collect service status facts
+  hosts: all
+  become: true
+  tasks:
+     - name: collect service status facts
+       ansible.builtin.service_facts:
+           
+     - name: display networkmanager service state
+       ansible.builtin.debug:
+          var: ansible_facts['services']['NetworkManager.service']['state']

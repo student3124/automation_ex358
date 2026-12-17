@@ -8,4 +8,8 @@
        
       - name: display NetworkManager service state
         ansible.builtin.debug:
-            var: ansible_facts['services']['NetworkManager.service']['state']
+          msg: >-
+              - "service: NetworkManager"
+              - "state: {{ ansible_facts['services']['NetworkManager.service']['state'] }}"
+              - "service: httpd"
+              - "state: {{ ansible_facts['services']['httpd.service']['state'] }}"
