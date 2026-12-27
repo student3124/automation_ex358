@@ -1,0 +1,12 @@
+---
+- name: ensure NICs have the right configuration 
+  hosts: node1
+  become: true
+
+  roles:
+    - redhat.rhel_system_roles.network
+
+  tasks:
+      - name: active ens224 connection
+        ansible.builtin.command:
+            cmd: nmcli connection up ens224

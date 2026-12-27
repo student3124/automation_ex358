@@ -1,0 +1,8 @@
+---
+network_connections:
+   - name: ens192
+     type: ethernet
+     state: up
+     persistent_state: present
+     ip:
+       address: 192.168.1.151/24

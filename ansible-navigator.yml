@@ -1,4 +1,10 @@
 ---
 ansible-navigator:
+  execution-environment:
+    image: ghcr.io/ansible/creator-ee:v0.22.0
+    enabled: true
+    pull:
+      policy: missing
+    container-engine: podman
   playbook-artifact:
     enable: false
