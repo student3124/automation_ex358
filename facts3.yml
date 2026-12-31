@@ -1,0 +1,8 @@
+---
+- name: display ipv4 address 
+  hosts: test
+  become: true
+  tasks:
+     - name: display ip address
+       ansible.builtin.debug:
+           var: ansible_facts['ens160']['ipv4']['address']

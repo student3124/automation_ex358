@@ -1,9 +1,12 @@
 ---
-network_connections:
-  - name: ens224
-    type: ethernet
-    state: up
-    persistent_state: present
-    ip:
+network_connections:               #-> network connection variable
+  - name: ens224                   #-> uses the connection name
+    type: ethernet                 #-> sets the connection type of ethernet
+    state: up                      #-> active the connection profile
+    persistent_state: present      #-> makes the connection persistent
+    autoconnect: yes               #-> automatically starts the connection at boot. this is default
+    # mac: 00:0c:29:23:e4:32         #-> restricts the connection settings to only be used by the device with that MAC address
+    # zone: external                 #-> configures external as the firewalld zone for the connection
+    ip:                            #-> configures ip address for the connection
       address:
          - 192.168.1.150/24

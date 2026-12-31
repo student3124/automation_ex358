@@ -1,0 +1,13 @@
+2026-12-30T14:07:34.019222+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '20340999-da4e-420c-bd43-7a2c61246d5a', 'counter': 1, 'stdout': '\x1b[0;31mERROR! the playbook: ip_play.yml could not be found\x1b[0m', 'start_line': 0, 'end_line': 1, 'runner_ident': '3805f888-1157-4585-a039-abb64e8d4551', 'created': '2026-12-30T14:07:34.017645+00:00'}
+2026-12-30T14:24:42.721658+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' Image inspection failed, image assumed to be corrupted or missing
+2026-12-30T14:24:42.723279+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' stdout: []
+
+2026-12-30T14:24:42.723373+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' stderr: Error: error inspecting object: localhost/ex358-ee:1.0: image not known
+
+2026-12-30T14:24:45.878904+00:00 ERROR 'ansible_navigator.image_manager.puller._log_message' Execution environment pull failed
+2026-12-30T14:24:49.262698+00:00 ERROR 'ansible_navigator.actions.collections._run_runner' [33mWARN[0m[0000] Failed, retrying in 1s ... (1/3). Error: initializing source docker://localhost/ex358-ee:1.0: pinging container registry localhost: Get "https://localhost/v2/": dial tcp [::1]:443: connect: connection refused 
+[33mWARN[0m[0001] Failed, retrying in 1s ... (2/3). Error: initializing source docker://localhost/ex358-ee:1.0: pinging container registry localhost: Get "https://localhost/v2/": dial tcp [::1]:443: connect: connection refused 
+[33mWARN[0m[0002] Failed, retrying in 1s ... (3/3). Error: initializing source docker://localhost/ex358-ee:1.0: pinging container registry localhost: Get "https://localhost/v2/": dial tcp [::1]:443: connect: connection refused 
+Error: initializing source docker://localhost/ex358-ee:1.0: pinging container registry localhost: Get "https://localhost/v2/": dial tcp [::1]:443: connect: connection refused
+
+2026-12-30T14:24:49.828811+00:00 ERROR 'ansible_navigator.actions.collections._parse' Unable to extract collection json from stdout

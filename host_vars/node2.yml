@@ -1,6 +1,6 @@
 ---
 network_connections:
-   - name: ens192
+   - name: ens224
      type: ethernet
      state: up
      persistent_state: present

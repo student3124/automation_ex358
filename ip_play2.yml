@@ -1,0 +1,6 @@
+---
+- name: configure network interfaces
+  hosts: test
+  become: true
+  roles:
+     - redhat.rhel_system_roles.network

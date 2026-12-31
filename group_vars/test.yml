@@ -1,0 +1,9 @@
+---
+network_connections:
+   - name: ens224
+     type: ethernet
+     ip:
+       dhcp4: yes
+       dhcp6: yes
+     autoconnect: yes
+     state: up
